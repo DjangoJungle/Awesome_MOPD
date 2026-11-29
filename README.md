@@ -10,6 +10,7 @@ A curated list of papers and technical reports related to **Multi-Teacher On-Pol
 
 ### Foundations & Capability Integration
 
+- Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from Multimodal Specialists [![arXiv](https://img.shields.io/badge/arXiv-2611.34397-b31b1b.svg)](http://arxiv.org/abs/2611.34397)
 - Branch and Consolidate: A Unified Recipe for Multi-Teacher On-Policy Distillation [![arXiv](https://img.shields.io/badge/arXiv-2611.32515-b31b1b.svg)](http://arxiv.org/abs/2611.32515)
 - A Fisher-Geometric View of Multi-Teacher On-Policy Distillation [![arXiv](https://img.shields.io/badge/arXiv-2610.26525-b31b1b.svg)](http://arxiv.org/abs/2610.26525)
 - ACLArena: Agent Continual Learning in Multi-stage Post-training [![arXiv](https://img.shields.io/badge/arXiv-2609.23989-b31b1b.svg)](http://arxiv.org/abs/2609.23989)
@@ -67,6 +68,7 @@ A curated list of papers and technical reports related to **Multi-Teacher On-Pol
 
 ### Applications In Different Domains
 
+- OmniMeld: Enhancing Audio-Visual Understanding via Multi-Teacher On-Policy Distillation [![arXiv](https://img.shields.io/badge/arXiv-2611.33861-b31b1b.svg)](http://arxiv.org/abs/2611.33861)
 - Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation [![arXiv](https://img.shields.io/badge/arXiv-2611.30997-b31b1b.svg)](http://arxiv.org/abs/2611.30997)
 - M3OPD-Reasoner: An Open Recipe for Post-Training Multimodal Reasoning with Multi-Teacher On-Policy Distillation [![arXiv](https://img.shields.io/badge/arXiv-2611.23034-b31b1b.svg)](http://arxiv.org/abs/2611.23034)
 - Conflict-Aware Multi-Teacher On-Policy Distillation in Aligned Action Spaces for Cross-Game Generalization [![arXiv](https://img.shields.io/badge/arXiv-2611.21094-b31b1b.svg)](http://arxiv.org/abs/2611.21094)
