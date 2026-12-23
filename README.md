@@ -10,6 +10,7 @@ A curated list of papers and technical reports related to **Multi-Teacher On-Pol
 
 ### Foundations & Capability Integration
 
+- Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation [![arXiv](https://img.shields.io/badge/arXiv-2612.36522-b31b1b.svg)](http://arxiv.org/abs/2612.36522) [![Code](https://img.shields.io/badge/GitHub-MOPD--Bench-181717.svg)](https://github.com/aim-uofa/MOPD-Bench)
 - Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from Multimodal Specialists [![arXiv](https://img.shields.io/badge/arXiv-2611.34397-b31b1b.svg)](http://arxiv.org/abs/2611.34397)
 - Branch and Consolidate: A Unified Recipe for Multi-Teacher On-Policy Distillation [![arXiv](https://img.shields.io/badge/arXiv-2611.32515-b31b1b.svg)](http://arxiv.org/abs/2611.32515)
 - A Fisher-Geometric View of Multi-Teacher On-Policy Distillation [![arXiv](https://img.shields.io/badge/arXiv-2610.26525-b31b1b.svg)](http://arxiv.org/abs/2610.26525)
