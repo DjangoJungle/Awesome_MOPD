@@ -10,6 +10,8 @@ A curated list of papers and technical reports related to **Multi-Teacher On-Pol
 
 ### Foundations & Capability Integration
 
+- Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation [![arXiv](https://img.shields.io/badge/arXiv-2612.36522-b31b1b.svg)](http://arxiv.org/abs/2612.36522)
+- Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning [![arXiv](https://img.shields.io/badge/arXiv-2611.34703-b31b1b.svg)](http://arxiv.org/abs/2611.34703)
 - Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from Multimodal Specialists [![arXiv](https://img.shields.io/badge/arXiv-2611.34397-b31b1b.svg)](http://arxiv.org/abs/2611.34397)
 - Branch and Consolidate: A Unified Recipe for Multi-Teacher On-Policy Distillation [![arXiv](https://img.shields.io/badge/arXiv-2611.32515-b31b1b.svg)](http://arxiv.org/abs/2611.32515)
 - A Fisher-Geometric View of Multi-Teacher On-Policy Distillation [![arXiv](https://img.shields.io/badge/arXiv-2610.26525-b31b1b.svg)](http://arxiv.org/abs/2610.26525)
@@ -23,6 +25,10 @@ A curated list of papers and technical reports related to **Multi-Teacher On-Pol
 
 ### Methods & Optimization
 
+- Merge Once, Then Distill: Rethinking When to Use Expert Weights in Multi-Teacher On-Policy Distillation [![arXiv](https://img.shields.io/badge/arXiv-2612.28478-b31b1b.svg)](http://arxiv.org/abs/2612.28478)
+- A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth [![arXiv](https://img.shields.io/badge/arXiv-2612.28238-b31b1b.svg)](http://arxiv.org/abs/2612.28238)
+- VISTA: Efficient Multi-Teacher On-Policy Distillation for Large Language Models via Routing-Preserving Importance Sampling [![arXiv](https://img.shields.io/badge/arXiv-2612.07534-b31b1b.svg)](http://arxiv.org/abs/2612.07534)
+- CP-MOPD: Consensus Policy-Guided Multimodal Multi-Expert On-Policy Distillation [![arXiv](https://img.shields.io/badge/arXiv-2612.01698-b31b1b.svg)](http://arxiv.org/abs/2612.01698)
 - Replay, Don't Resample: Off-Policy Consolidation of Long-Horizon RL Experts [![arXiv](https://img.shields.io/badge/arXiv-2611.24059-b31b1b.svg)](http://arxiv.org/abs/2611.24059)
 - Composable Soft-Prompt Distillation of RL Experts: Toward Continual Post-Training [![alphaXiv](https://img.shields.io/badge/alphaXiv-2611.composable--soft--prompt--distillation-1f6feb.svg)](https://www.alphaxiv.org/abs/2611.composable-soft-prompt-distillation)
 - Robust Domain-Mixture Scheduling for Multi-Teacher On-Policy Distillation [![arXiv](https://img.shields.io/badge/arXiv-2611.12012-b31b1b.svg)](http://arxiv.org/abs/2611.12012)
@@ -47,6 +53,7 @@ A curated list of papers and technical reports related to **Multi-Teacher On-Pol
 - Learn from Whoever Is Right: Answer-Verified Multi-Teacher Distillation for Multi-Domain LLMs [![arXiv](https://img.shields.io/badge/arXiv-2609.02548-b31b1b.svg)](http://arxiv.org/abs/2609.02548)
 - Recovering General Capabilities via Uncertainty-Calibrated Multi-Teacher On-Policy Distillation [![arXiv](https://img.shields.io/badge/arXiv-2608.26735-b31b1b.svg)](http://arxiv.org/abs/2608.26735)
 - D3-MOPD: Adaptive Dynamic Domain ScheDuling for Efficient Multi-Teacher Distillation [![arXiv](https://img.shields.io/badge/arXiv-2608.24987-b31b1b.svg)](http://arxiv.org/abs/2608.24987)
+- SMOPD: Multi-Reward Reinforcement Learning via Specialize-and-Merge Online Policy Distillation [![arXiv](https://img.shields.io/badge/arXiv-2608.03092-b31b1b.svg)](http://arxiv.org/abs/2608.03092)
 - Beyond the Best Teacher: Expanding and Compressing the Reasoning Solution Manifold [![arXiv](https://img.shields.io/badge/arXiv-2607.27770-b31b1b.svg)](http://arxiv.org/abs/2607.27770)
 - Weak-to-Strong On-Policy Distillation [![arXiv](https://img.shields.io/badge/arXiv-2607.26246-b31b1b.svg)](http://arxiv.org/abs/2607.26246)
 - H-OPD: Confidence Aware Heterogeneous Multi-Teacher Multimodal On-policy Distillation [![arXiv](https://img.shields.io/badge/arXiv-2607.02592-b31b1b.svg)](http://arxiv.org/abs/2607.02592)
@@ -56,6 +63,8 @@ A curated list of papers and technical reports related to **Multi-Teacher On-Pol
 
 ### Analysis & Failure Modes
 
+- Recovery, Transfer and Forgetting with On-Policy Distillation [![arXiv](https://img.shields.io/badge/arXiv-2612.13544-b31b1b.svg)](http://arxiv.org/abs/2612.13544)
+- Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation [![arXiv](https://img.shields.io/badge/arXiv-2612.11322-b31b1b.svg)](http://arxiv.org/abs/2612.11322)
 - Janus-MOPD: Tracing the Student Learning Dynamics in Multi-Teacher On-Policy Distillation [![arXiv](https://img.shields.io/badge/arXiv-2611.15341-b31b1b.svg)](http://arxiv.org/abs/2611.15341)
 - On the Generalization Limitation of On-Policy Distillation for Post-RL Consolidation [![arXiv](https://img.shields.io/badge/arXiv-2611.05609-b31b1b.svg)](http://arxiv.org/abs/2611.05609)
 - Rethinking Self-Distillation for Multi-Teacher Capability Merging [![arXiv](https://img.shields.io/badge/arXiv-2610.04272-b31b1b.svg)](http://arxiv.org/abs/2610.04272)
@@ -94,6 +103,10 @@ A curated list of papers and technical reports related to **Multi-Teacher On-Pol
 
 ## 3. Technical Reports
 
+- InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry [![arXiv](https://img.shields.io/badge/arXiv-2612.21257-b31b1b.svg)](http://arxiv.org/abs/2612.21257)
+- LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence [![arXiv](https://img.shields.io/badge/arXiv-2612.16318-b31b1b.svg)](http://arxiv.org/abs/2612.16318)
+- MiniMax-M4: Scaling Model Intelligence Under Compute Constraints [![arXiv](https://img.shields.io/badge/arXiv-2612.11484-b31b1b.svg)](http://arxiv.org/abs/2612.11484)
+- InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence [![arXiv](https://img.shields.io/badge/arXiv-2611.41324-b31b1b.svg)](http://arxiv.org/abs/2611.41324)
 - KMed-31B Technical Report [![arXiv](https://img.shields.io/badge/arXiv-2611.28719-b31b1b.svg)](http://arxiv.org/abs/2611.28719)
 - LingSante MedGuard Technical Report [![arXiv](https://img.shields.io/badge/arXiv-2611.25509-b31b1b.svg)](http://arxiv.org/abs/2611.25509)
 - Mistral Large 4 [![alphaXiv](https://img.shields.io/badge/alphaXiv-2611.mistral--large--4-1f6feb.svg)](https://www.alphaxiv.org/abs/2611.mistral-large-4)
